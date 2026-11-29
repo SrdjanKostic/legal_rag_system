@@ -1,0 +1,7 @@
+﻿pitanje,pristup,latencija_llm_ms
+q1,A (kb_fixed),933.13
+q1,B (kb_articles),1378.26
+q2,A (kb_fixed),2736.34
+q2,B (kb_articles),2509.66
+q3,A (kb_fixed),3451.25
+q3,B (kb_articles),2443.95

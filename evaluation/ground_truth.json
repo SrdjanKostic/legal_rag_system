@@ -1,0 +1,31 @@
+{
+  "q1": {
+    "question": "Koje uslove mora da ispuni društvo za upravljanje alternativnim investicionim fondovima da bi dobilo dozvolu za rad i koji organ odlučuje o njoj?",
+    "relevant": [
+      {"law": "Zakon o alternativnim investicionim fondovima", "article": 20},
+      {"law": "Zakon o alternativnim investicionim fondovima", "article": 24},
+      {"law": "Zakon o alternativnim investicionim fondovima", "article": 26},
+      {"law": "Zakon o alternativnim investicionim fondovima", "article": 27},
+      {"law": "Zakon o alternativnim investicionim fondovima", "article": 33}
+    ]
+  },
+  "q2": {
+    "question": "Šta zakon o tržištu kapitala smatra insajderskim informacijama i koje zabrane važe za lica koja takve informacije poseduju?",
+    "relevant": [
+      {"law": "Zakon o tržištu kapitala", "article": 271},
+      {"law": "Zakon o tržištu kapitala", "article": 272},
+      {"law": "Zakon o tržištu kapitala", "article": 274},
+      {"law": "Zakon o tržištu kapitala", "article": 278}
+    ]
+  },
+  "q3": {
+    "question": "Koje mere dubinske analize stranke mora da sprovede obveznik pre uspostavljanja poslovnog odnosa sa klijentom, i kada se one mogu pojednostaviti?",
+    "relevant": [
+      {"law": "Zakon o sprečavanju pranja novca i finansiranja terorizma", "article": 7},
+      {"law": "Zakon o sprečavanju pranja novca i finansiranja terorizma", "article": 8},
+      {"law": "Zakon o sprečavanju pranja novca i finansiranja terorizma", "article": 9},
+      {"law": "Zakon o sprečavanju pranja novca i finansiranja terorizma", "article": 42},
+      {"law": "Zakon o sprečavanju pranja novca i finansiranja terorizma", "article": 43}
+    ]
+  }
+}
